@@ -1,0 +1,89 @@
+{
+  "target": "dissolved_oxygen",
+  "transform": "raw",
+  "model": "sidecar",
+  "source_run": "absolute_mlp_raw_log_no_pose_v3_seed0",
+  "label_hash": "fc04f3b2c08db6bcd6e780e3d44158368f1eba2acdbd0ba9fe696e636afefb4d",
+  "cache": "81807a371e62847e11eec63949b721c195219fda091c95e645c0952a1be01265",
+  "code": {
+    "model.py": "e50a16fca085577d7e6127f8af396e90ef85ecde6e2db00d28f1ea82deffb6bd",
+    "sidecar_train.py": "debfc32b0e83fbfaa95c5b563c21f718f97dae7e6ca75ddaa6307282b88acdbb",
+    "common.py": "c3f1787c1ef27ce9f20dfa6d9455405a37a3766a5daf2e15a9d316313c19cc2e",
+    "cache.py": "50f3e9af6558d015bfdb6bda165eb929516d4c7c15451d453b6b130485cc78d0"
+  },
+  "torch": "2.14.1+cu130",
+  "device": "cuda",
+  "epochs": 10,
+  "batch": 64,
+  "accum": 1,
+  "lr": 0.0003,
+  "wd": 0.01,
+  "seed": 0,
+  "dim": 128,
+  "heads": 4,
+  "feature_dropout": 0.1,
+  "feature_stats": [
+    {
+      "feature": "discharge",
+      "transform": "log1p",
+      "mean": 5.4755371839156535,
+      "sd": 3.3635288827230863,
+      "train_n": 15413
+    },
+    {
+      "feature": "incoming_shortwave_radiation",
+      "transform": "log1p",
+      "mean": 5.432070603706326,
+      "sd": 1.3030747929848383,
+      "train_n": 14921
+    },
+    {
+      "feature": "surface_PAR",
+      "transform": "log1p",
+      "mean": 5.146943004019041,
+      "sd": 1.614902640780632,
+      "train_n": 14175
+    },
+    {
+      "feature": "turbidity",
+      "transform": "log1p",
+      "mean": 1.608178447401402,
+      "sd": 1.1445769758403488,
+      "train_n": 15235
+    },
+    {
+      "feature": "pH",
+      "transform": "raw",
+      "mean": 7.53446687404858,
+      "sd": 0.8172624619672159,
+      "train_n": 15109
+    },
+    {
+      "feature": "specific_conductance",
+      "transform": "log1p",
+      "mean": 4.938152722690814,
+      "sd": 1.1730742043895788,
+      "train_n": 15305
+    },
+    {
+      "feature": "nitrate",
+      "transform": "log1p",
+      "mean": 2.31877482793191,
+      "sd": 1.1239280834968517,
+      "train_n": 11412
+    },
+    {
+      "feature": "fDOM",
+      "transform": "log1p",
+      "mean": 3.109177448831459,
+      "sd": 0.7792072108827947,
+      "train_n": 11750
+    }
+  ],
+  "target_mu": 9.24078310517096,
+  "target_sd": 1.8622547523011141,
+  "native_sd": 1.8622547523011141,
+  "attention_samples": 8,
+  "workers": 0,
+  "threads": 4
+}

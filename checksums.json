@@ -1,0 +1,19 @@
+{
+  "examples/images/FLNT_fall.jpg": "1ac189e46fa3ab3f28245c7a5491be0c942dfa20f8a90ea5c1d84caf83cb40ab",
+  "examples/images/FLNT_spring.jpg": "1c5c879d156c88fabe925b69464973f481201e08e4480a74565769e777291f2b",
+  "examples/images/FLNT_summer.jpg": "1762eb24636ac6be0e693fafe7fc2fd8570835a8180ed2a42aba54f32dff9797",
+  "examples/images/FLNT_winter.jpg": "d972bad2a94056c10368d84ab7a3ff3afa723630f0af6461cf0e5fcaa7b7ae9b",
+  "examples/images/HOPB_fall.jpg": "67600972cce294d8fd3ec0921cd99c11f14b474121126007abcc874c4e0539cd",
+  "examples/images/HOPB_spring.jpg": "16ba709b041c081242d7550bfa7f5e737ca3626a4e2f3a821ac175485ead17e2",
+  "examples/images/HOPB_summer.jpg": "8dfea0c0d19478712b67686c9e9f16a3a8e0073bf1801ad31a2b9c3474bc53ba",
+  "examples/images/HOPB_winter.jpg": "9319c1a2aee19fec0931d6967394b8c25d8552f423dd197d70bee5a529021389",
+  "examples/provenance.json": "792b8b0f80a8beaf6e2f17b2f36599709a74b9cfa535726f523ae4f2db8447e5",
+  "examples/samples.csv": "5d85c720df48d3b61e38ee1b383bb85685db216e361de61835f6d1a7c2793c46",
+  "examples/tokens.npz": "54849ae0ae7dd72e9f4bad9269f558c8b53a11f41edf5fcb01ead760860c746b",
+  "model.py": "e50a16fca085577d7e6127f8af396e90ef85ecde6e2db00d28f1ea82deffb6bd",
+  "weights/backbone_spec.json": "75cd6aeadd36ec58a349c0bd4b4dc791e1d805bbfd449077de4f8b9756d7de88",
+  "weights/dissolved_oxygen/best_model.pt": "ae1c97c0496c6d53f4eebe75645a8a80018a6758169902f5b13d2a2aa01d5efd",
+  "weights/dissolved_oxygen/run_spec.json": "fc2096f106fbce6abb00dbc57c63585544d44e3f274cabec28e47f2ef58407b4",
+  "weights/pH/best_model.pt": "2a905daf81fb2d64f81bc3fb69505cc3fc277c369fa53f536e2cfcfaef426800",
+  "weights/pH/run_spec.json": "9f3d77b3d1a8ee2a97240fe2a971470419b6c00058ce698eb1b824b9c370cdc5"
+}

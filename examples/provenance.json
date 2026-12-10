@@ -1,0 +1,26 @@
+[
+  {
+    "site": "HOPB",
+    "target": "dissolved_oxygen",
+    "transform": "raw",
+    "selection_target": "dissolved_oxygen",
+    "selection": "Minimum native absolute error within each season for the prediction target",
+    "n_full": 1333,
+    "full_test_r2": 0.9068103654157549,
+    "n_examples": 4,
+    "checkpoint_sha256": "ae1c97c0496c6d53f4eebe75645a8a80018a6758169902f5b13d2a2aa01d5efd",
+    "training_cache_fingerprint": "81807a371e62847e11eec63949b721c195219fda091c95e645c0952a1be01265"
+  },
+  {
+    "site": "FLNT",
+    "target": "pH",
+    "transform": "raw",
+    "selection_target": "pH",
+    "selection": "Minimum native absolute error within each season for the prediction target",
+    "n_full": 2075,
+    "full_test_r2": 0.612127561247629,
+    "n_examples": 4,
+    "checkpoint_sha256": "2a905daf81fb2d64f81bc3fb69505cc3fc277c369fa53f536e2cfcfaef426800",
+    "training_cache_fingerprint": "81807a371e62847e11eec63949b721c195219fda091c95e645c0952a1be01265"
+  }
+]
